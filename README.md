@@ -9,5 +9,5 @@ Frontend developer. I build web applications with React and TypeScript using the
 - **Routing:** [TanStack Router](https://tanstack.com/router)
 - **Data:** [TanStack Query](https://tanstack.com/query), [axios](https://axios-http.com/)
 - **Tests:** [Vitest](https://vitest.dev/) (unit tests in Node.js and browser tests in Chromium), [MSW](https://mswjs.io/)
-- **Code quality:** ESLint, Prettier, Oxlint, Oxfmt, [Steiger](https://github.com/feature-sliced/steiger) (FSD checks), commitlint, husky, lint-staged
+- **Code quality:** commitlint, ESLint, husky, lint-staged, Oxfmt, Oxlint, Prettier, [Steiger](https://github.com/feature-sliced/steiger) (FSD checks)
 - **CI/CD:** GitHub Actions, GitLab CI, Vercel
