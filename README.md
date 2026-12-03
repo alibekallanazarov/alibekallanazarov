@@ -1,6 +1,6 @@
 # Alibek Allanazarov
 
-Frontend developer. I build web applications with React and TypeScript using the [Feature-Sliced Design](https://feature-sliced.design/) architecture and keep code consistent with strict linting, automated tests and documentation. I may look goofy, but my ESLint config is dead serious.
+Frontend developer. I build web applications with React and TypeScript using the [Feature-Sliced Design](https://feature-sliced.design/) architecture and component libraries following [Atomic Design](https://atomicdesign.bradfrost.com/), and keep code consistent with strict linting, automated tests and documentation. I may look goofy, but my ESLint config is dead serious.
 
 ## Stack
 
