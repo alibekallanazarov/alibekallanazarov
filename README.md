@@ -1,13 +1,13 @@
 # Alibek Allanazarov
 
-Frontend developer. I build web applications with React and TypeScript using the [Feature-Sliced Design](https://feature-sliced.design/) architecture and component libraries following [Atomic Design](https://atomicdesign.bradfrost.com/), and keep code consistent with strict linting, automated tests and documentation. I may look goofy, but my ESLint config is dead serious.
+Фронтенд-разработчик. Пишу веб-приложения на React и TypeScript по архитектуре [Feature-Sliced Design](https://feature-sliced.design/) и библиотеки компонентов по [atomic design](https://atomicdesign.bradfrost.com/). Код держу единообразным за счёт строгого линтинга, автотестов и документации. Выгляжу несерьёзно, но конфиг ESLint у меня очень серьёзный.
 
-## Stack
+## Стек
 
-- **Build:** [TypeScript](https://www.typescriptlang.org/), [Vite](https://vite.dev/), [Vite+](https://viteplus.dev/)
-- **UI:** [React](https://react.dev/), [React Aria](https://react-spectrum.adobe.com/react-aria/), [Storybook](https://storybook.js.org/), [Tailwind CSS](https://tailwindcss.com/)
-- **Routing:** [TanStack Router](https://tanstack.com/router)
-- **Data:** [axios](https://axios-http.com/), [TanStack Query](https://tanstack.com/query)
-- **Tests:** [MSW](https://mswjs.io/), [Vitest](https://vitest.dev/) (unit tests in Node.js and browser tests in Chromium)
-- **Code quality:** commitlint, ESLint, husky, lint-staged, Oxfmt, Oxlint, Prettier, [Steiger](https://github.com/feature-sliced/steiger) (FSD checks)
+- **Сборка:** TypeScript, Vite, Vite+
+- **UI:** React, React Aria, Storybook, Tailwind CSS
+- **Маршрутизация:** TanStack Router
+- **Данные:** axios, TanStack Query
+- **Тесты:** MSW, Vitest (unit в Node.js и browser-тесты в Chromium)
+- **Качество кода:** commitlint, ESLint, husky, lint-staged, Oxfmt, Oxlint, Prettier, Steiger (проверка FSD)
 - **CI/CD:** GitHub Actions, GitLab CI, Vercel
