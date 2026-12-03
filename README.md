@@ -8,6 +8,6 @@
 - **UI:** React, React Aria, Storybook, Tailwind CSS
 - **Маршрутизация:** TanStack Router
 - **Данные:** axios, TanStack Query
-- **Тесты:** MSW, Vitest (unit в Node.js и browser-тесты в Chromium)
+- **Тесты:** MSW, Vitest
 - **Качество кода:** commitlint, ESLint, husky, lint-staged, Oxfmt, Oxlint, Prettier, Steiger (проверка FSD)
 - **CI/CD:** GitHub Actions, GitLab CI, Vercel
