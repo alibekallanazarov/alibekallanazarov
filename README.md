@@ -1,6 +1,6 @@
 # Alibek Allanazarov
 
-Фронтенд-разработчик. Пишу веб-приложения на React и TypeScript по архитектуре [Feature-Sliced Design](https://feature-sliced.design/) и библиотеки компонентов по [atomic design](https://atomicdesign.bradfrost.com/). Код держу единообразным за счёт строгого линтинга, автотестов и документации. Выгляжу несерьёзно, но конфиг ESLint у меня очень серьёзный.
+Фронтенд-разработчик. Пишу веб-приложения на React и TypeScript по архитектуре [Feature-Sliced Design](https://feature-sliced.design/) и библиотеки компонентов по [atomic design](https://atomicdesign.bradfrost.com/). Код держу единообразным за счёт строгого линтинга, автотестов и документации.
 
 ## Стек
 
