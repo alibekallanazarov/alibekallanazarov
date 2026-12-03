@@ -4,10 +4,10 @@ Frontend developer. I build web applications with React and TypeScript using the
 
 ## Stack
 
-- **Build:** [Vite](https://vite.dev/), [Vite+](https://viteplus.dev/), [TypeScript](https://www.typescriptlang.org/)
-- **UI:** [React](https://react.dev/), [Tailwind CSS](https://tailwindcss.com/), [React Aria](https://react-spectrum.adobe.com/react-aria/), [Storybook](https://storybook.js.org/)
+- **Build:** [TypeScript](https://www.typescriptlang.org/), [Vite](https://vite.dev/), [Vite+](https://viteplus.dev/)
+- **UI:** [React](https://react.dev/), [React Aria](https://react-spectrum.adobe.com/react-aria/), [Storybook](https://storybook.js.org/), [Tailwind CSS](https://tailwindcss.com/)
 - **Routing:** [TanStack Router](https://tanstack.com/router)
-- **Data:** [TanStack Query](https://tanstack.com/query), [axios](https://axios-http.com/)
-- **Tests:** [Vitest](https://vitest.dev/) (unit tests in Node.js and browser tests in Chromium), [MSW](https://mswjs.io/)
+- **Data:** [axios](https://axios-http.com/), [TanStack Query](https://tanstack.com/query)
+- **Tests:** [MSW](https://mswjs.io/), [Vitest](https://vitest.dev/) (unit tests in Node.js and browser tests in Chromium)
 - **Code quality:** commitlint, ESLint, husky, lint-staged, Oxfmt, Oxlint, Prettier, [Steiger](https://github.com/feature-sliced/steiger) (FSD checks)
 - **CI/CD:** GitHub Actions, GitLab CI, Vercel
