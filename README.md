@@ -6,7 +6,7 @@
 
 - **Сборка:** TypeScript, Vite, Vite+
 - **UI:** HeroUI, React, React Aria, Storybook, Tailwind CSS
-- **Telegram:** `@tma.js/sdk-react`
+- **Telegram:** @tma.js
 - **Маршрутизация:** TanStack Router
 - **Данные:** axios, TanStack Query
 - **Состояние:** Zustand
